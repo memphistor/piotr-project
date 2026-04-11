@@ -55,17 +55,6 @@ const HeroSection = () => {
           </p>
         </motion.div>
 
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 1.3 }}
-          className="mt-12"
-        >
-          <a href="#plan" className="text-muted-foreground hover:text-primary transition-colors animate-bounce inline-block">
-            <span className="text-sm block mb-1">Scrolluj po plan</span>
-            <span className="text-2xl">↓</span>
-          </a>
-        </motion.div>
       </div>
     </section>
   );
