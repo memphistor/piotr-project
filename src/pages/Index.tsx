@@ -2,10 +2,12 @@ import HeroSection from "@/components/HeroSection";
 import DaySection from "@/components/DaySection";
 import TimelineEvent from "@/components/TimelineEvent";
 import InfoCard from "@/components/InfoCard";
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { motion } from "framer-motion";
+import { useState } from "react";
 
 const Index = () => {
+  const [sundayPlan, setSundayPlan] = useState<"A" | "B">("A");
+
   return (
     <div className="min-h-screen bg-background text-foreground">
       <HeroSection />
@@ -21,7 +23,7 @@ const Index = () => {
           <TimelineEvent
             time="Do ustalenia"
             title="Tajna zbiórka i porwanie Ostrego"
-            description="Zbieramy się cicho pod chatą Ostrego. Potrzebnych min. 1, max 3 wspólników, którzy urwą się wcześniej z roboty — bo od razu jedziemy na Escape Forest. Porywamy Ostrego i ładujemy do busa z zawiązanymi oczami."
+            description="Zbieramy się cicho pod chatą Ostrego. Potrzebuję minimum 1 osobę, max 3 wspólników, którzy urwą się wcześniej z roboty. Ten skład jedzie razem ze mną i Ostrym na Escape Forest (max 5 osób na grupę). Jeśli chętnych będzie więcej — coś wymyślę. Porywamy Ostrego i ładujemy do busa z zawiązanymi oczami."
             emoji="🥷"
             color="pink"
             funFact="Ostry pewnie będzie myślał, że idzie wyrzucić śmieci. Nie idzie."
@@ -30,16 +32,16 @@ const Index = () => {
           <TimelineEvent
             time="~15:30"
             title="Escape Forest — Pabianice"
-            description="Scenariusz: POSTAPO. Ostry ląduje w lesie z zawiązanymi oczami, zdejmujemy opaskę i… ma 2 godziny, żeby uciec. Zagadki w lesie, bo Ostry kocha łamigłówki. Idealny prolog — od razu z grubej rury. Reszta ekipy dołącza pod koniec (~17:30)."
+            description="Scenariusz: POSTAPO. Ostry ląduje w lesie z zawiązanymi oczami, zdejmujemy opaskę i… ma 2 godziny, żeby uciec. Zagadki w lesie, bo Ostry kocha łamigłówki. Idealny prolog — od razu z grubej rury."
             emoji="🌲"
             color="green"
-            funFact="📍 ul. Stara 666, Pabianice. Limit 5 osób — kto pierwszy, ten lepszy."
+            funFact="📍 ul. Stara 666, Pabianice. Max 5 osób na grupę."
           />
 
           <TimelineEvent
             time="~17:30"
-            title="Załadunek i jazda do Poznania"
-            description="Pakujemy się do aut i ruszamy. Ok. 2,5h drogi. Po drodze browary, muzyka i jakieś zadanie/zagadka dla Ostrego — żeby się nie nabzdryngolił za szybko (jest na diecie przed ślubem, mało pije, jak 13 ziomków powie 'da ze mną się nie napijesz' to leży przed Poznaniem)."
+            title="Zbiórka reszty ekipy i jazda do Poznania"
+            description="Reszta ekipy, która nie była na Escape Forest, podjeżdża na 17:30 pod adres: ul. Stara 666, Pabianice. Pakujemy się do aut i ruszamy. Ok. 2,5h drogi. Po drodze browary, muzyka i jakieś zadanie/zagadka dla Ostrego — żeby się nie nabzdryngolił za szybko (jest na diecie przed ślubem, mało pije, a jak 13 ziomków powie 'da ze mną się nie napijesz' to leży przed Poznaniem)."
             emoji="🚐"
             color="blue"
             funFact="Z Pabianic do Poznania jest szybciej niż z centrum Łodzi. Kto by pomyślał."
@@ -141,66 +143,145 @@ const Index = () => {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="pl-8 md:pl-12 pb-12"
+            className="pl-8 md:pl-12 pb-8"
           >
-            <Tabs defaultValue="planA" className="w-full">
-              <TabsList className="w-full mb-6">
-                <TabsTrigger value="planA" className="flex-1 text-base font-bold">
-                  ☀️ Plan A — Skok
-                </TabsTrigger>
-                <TabsTrigger value="planB" className="flex-1 text-base font-bold">
+            <div className="mb-4">
+              <p className="text-muted-foreground text-sm mb-3">Decydujemy rano w niedzielę — w zależności od pogody, stanu fizycznego i warunków na lotnisku:</p>
+              <div className="flex gap-2">
+                <button
+                  onClick={() => setSundayPlan("A")}
+                  className={`flex-1 py-3 px-4 rounded-lg text-base font-bold transition-all ${
+                    sundayPlan === "A"
+                      ? "bg-primary text-primary-foreground shadow-lg"
+                      : "bg-muted text-muted-foreground hover:bg-muted/80"
+                  }`}
+                >
+                  ☀️ Plan A — Skok ze spadochronem
+                </button>
+                <button
+                  onClick={() => setSundayPlan("B")}
+                  className={`flex-1 py-3 px-4 rounded-lg text-base font-bold transition-all ${
+                    sundayPlan === "B"
+                      ? "bg-primary text-primary-foreground shadow-lg"
+                      : "bg-muted text-muted-foreground hover:bg-muted/80"
+                  }`}
+                >
                   🌧️ Plan B — Grill u Ostrego
-                </TabsTrigger>
-              </TabsList>
+                </button>
+              </div>
+            </div>
 
-              <TabsContent value="planA">
-                <div className="rounded-xl border border-neon-gold/30 bg-neon-gold/5 p-5 md:p-6 space-y-4">
-                  <div className="flex items-center gap-3 mb-2">
-                    <span className="text-2xl">✈️</span>
-                    <span className="font-mono text-sm text-neon-gold opacity-70">Dobra pogoda + trzeźwość</span>
-                  </div>
-                  <h3 className="text-xl font-bold text-foreground">Tajny zjazd na lotnisko Bednary</h3>
-                  <p className="text-muted-foreground leading-relaxed">
-                    Zamiast jechać do Łodzi, skręcamy na lotnisko pod Poznaniem (~1h jazdy). Ostry orientuje się dopiero jak widzi spadochrony. <span className="text-primary font-bold">SKOK ZE SPADOCHRONEM</span> — to jest mój prezent dla Ostrego jako świadka! 🎁
+            {sundayPlan === "A" && (
+              <motion.div
+                initial={{ opacity: 0, y: 10 }}
+                animate={{ opacity: 1, y: 0 }}
+                className="rounded-xl border border-neon-gold/30 bg-neon-gold/5 p-5 md:p-6 space-y-4"
+              >
+                <div className="flex items-center gap-3 mb-2">
+                  <span className="text-2xl">✈️</span>
+                  <span className="font-mono text-sm text-neon-gold opacity-70">Kiedy: dobra pogoda + jesteśmy trzeźwi rano + lotnisko operuje</span>
+                </div>
+                <h3 className="text-xl font-bold text-foreground">Tajny zjazd na lotnisko Bednary</h3>
+                <div className="space-y-3 text-muted-foreground leading-relaxed">
+                  <p>
+                    <span className="text-primary font-bold">11:00</span> — Wsiadamy do aut. Ostry myśli, że jedziemy do Łodzi. Zamiast tego skręcamy na lotnisko <span className="font-bold text-foreground">Bednary</span> pod Poznaniem (~1h jazdy). Po drodze pijemy browary jak gdyby nigdy nic.
                   </p>
-                  <p className="text-muted-foreground leading-relaxed">
-                    Czas jazdy z lotniska do Łodzi jest taki sam jak z Camp Formoza (~2,5h), więc Ostry się nie kapnie, że jedziemy w złą stronę.
+                  <p>
+                    <span className="text-primary font-bold">~12:00</span> — Ostry orientuje się, że to lotnisko, nie Łódź. Widzi spadochrony. <span className="text-primary font-bold">SKOK ZE SPADOCHRONEM W TANDEMIE</span> — to jest mój prezent dla Ostrego jako świadka! 🎁
                   </p>
-                  <p className="text-muted-foreground leading-relaxed">
-                    Ja też skaczę, bo jak już tam być to czemu nie. <span className="text-primary font-bold">Kto jeszcze chce skoczyć — musi dać znać wcześniej</span> + zaliczka 400 zł (uwaga: może przepaść jeśli pogoda/warunki nie pozwolą!).
+                  <p>
+                    <span className="text-primary font-bold">~13:00–15:00</span> — Skoki (mogą być opóźnienia). Ja też skaczę. <span className="text-foreground font-bold">Kto jeszcze chce skoczyć — musi dać znać wcześniej + zaliczka 400 zł.</span> Uwaga: ta kasa może przepaść, jeśli pogoda/warunki nie pozwolą!
                   </p>
-                  <p className="text-sm italic text-muted-foreground/60">
-                    💡 Po skoku wracamy do Łodzi (~2,5h), wbijamy do Ostrego na ostatniego browarka i pogadanki. Potem się rozchodzimy.
+                  <p>
+                    <span className="text-primary font-bold">~15:00–15:30</span> — Wsiadamy w auta i jedziemy do Łodzi (~2,5h). Wbijamy do Ostrego na ostatniego browarka i pogadanki. Potem się rozchodzimy.
                   </p>
                 </div>
-              </TabsContent>
+              </motion.div>
+            )}
 
-              <TabsContent value="planB">
-                <div className="rounded-xl border border-neon-blue/30 bg-neon-blue/5 p-5 md:p-6 space-y-4">
-                  <div className="flex items-center gap-3 mb-2">
-                    <span className="text-2xl">🏠</span>
-                    <span className="font-mono text-sm text-neon-blue opacity-70">Zła pogoda / za mocny kac / skoki odwołane</span>
-                  </div>
-                  <h3 className="text-xl font-bold text-foreground">Grill u Ostrego</h3>
-                  <p className="text-muted-foreground leading-relaxed">
-                    Jeśli pogoda do dupy, jesteśmy za bardzo najebani albo skoki odwołane — jedziemy prosto do Ostrego. Martyna przygotuje karkówkę i zaopatrzenie. Wjeżdżamy na chatę, otwieramy bramę, wchodzimy, siadamy i mamy wyjebane. Klasyk.
+            {sundayPlan === "B" && (
+              <motion.div
+                initial={{ opacity: 0, y: 10 }}
+                animate={{ opacity: 1, y: 0 }}
+                className="rounded-xl border border-neon-blue/30 bg-neon-blue/5 p-5 md:p-6 space-y-4"
+              >
+                <div className="flex items-center gap-3 mb-2">
+                  <span className="text-2xl">🏠</span>
+                  <span className="font-mono text-sm text-neon-blue opacity-70">Kiedy: zła pogoda / za mocny kac / skoki odwołane</span>
+                </div>
+                <h3 className="text-xl font-bold text-foreground">Grill u Ostrego w Łodzi</h3>
+                <div className="space-y-3 text-muted-foreground leading-relaxed">
+                  <p>
+                    <span className="text-primary font-bold">11:00</span> — Zbieramy się i jedziemy prosto do Łodzi (~2,5h). Ostry myśli, że to koniec i rozejdziemy się pod jego domem. Haha. Nie.
                   </p>
-                  <p className="text-sm italic text-muted-foreground/60">
-                    💡 Na moim kawalerskim dokładnie tak wyglądał finał i to był najlepszy moment. Niby że już go zostawiamy, a po prostu wchodzimy i rozbieramy się i siadamy.
+                  <p>
+                    <span className="text-primary font-bold">~13:30</span> — Docieramy pod chatę Ostrego. Otwieramy bramę, wchodzimy, rozbieramy się, siadamy i mamy wyjebane. <span className="text-foreground font-bold">Martyna</span> przygotuje karkówkę i zaopatrzenie.
+                  </p>
+                  <p>
+                    <span className="text-primary font-bold">~14:00–17:00</span> — Grillujesz, pijesz browara, opowiadasz historyjki z kawalerskiego. Taki bonus chillout. Potem powolutku się rozchodzimy.
                   </p>
                 </div>
-              </TabsContent>
-            </Tabs>
+                <p className="text-sm italic text-muted-foreground/60">
+                  💡 Na moim kawalerskim dokładnie tak wyglądał finał i to był najlepszy moment. Niby że już go zostawiamy, a po prostu wchodzimy i siadamy.
+                </p>
+              </motion.div>
+            )}
           </motion.div>
-
-          <TimelineEvent
-            time="~13:00 – 15:00"
-            title="Pogadanki i pożegnanie"
-            description="Ostatni browarek, podsumowanie emocji, wymiana najlepszych momentów. Powolutku się rozchodzimy. A Ostry zostaje z uśmiechem i siniakami."
-            emoji="🍻"
-            color="green"
-          />
         </DaySection>
+
+        {/* CAMP FORMOZA W PIGUŁCE */}
+        <motion.div
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
+          viewport={{ once: true }}
+          className="mb-16"
+        >
+          <h2 className="text-3xl font-black text-foreground mb-8 flex items-center gap-3">
+            🏕️ Camp Formoza — w pigułce
+          </h2>
+          <div className="grid gap-4 md:grid-cols-2">
+            <InfoCard
+              title="Miejsce"
+              emoji="📍"
+              items={[
+                "Camp Formoza, okolice Poznania",
+                "Miejscowość: Brodowo",
+                "Pokoje 2-osobowe, 120 zł / osoba / noc",
+                "Salka imprezowa na 2 dni (piątek + sobota)",
+              ]}
+            />
+            <InfoCard
+              title="Co jest na miejscu"
+              emoji="🎯"
+              items={[
+                "Salka z piłkarzykami, dartem, bilardem",
+                "Paintball — 500 kulek / osobę w cenie, dokupienie 50 zł / 500 szt",
+                "Stawy i tereny do spacerów z piwkiem",
+                "Ewentualnie kajaki (do sprawdzenia na miejscu)",
+                "Grill z obsługą (wymóg Camp Formoza)",
+              ]}
+            />
+            <InfoCard
+              title="Noclegi"
+              emoji="🛏️"
+              items={[
+                "Pokoje 2-osobowe — podział ustalamy bliżej",
+                "2 noce: piątek → sobota, sobota → niedziela",
+                "Wymeldowanie niedziela do ~11:00",
+              ]}
+            />
+            <InfoCard
+              title="Zasady"
+              emoji="⚠️"
+              items={[
+                "Grill nie odpalamy sami — obsługa Camp Formoza",
+                "Swoje mięso i węgiel możemy dorzucić",
+                "Salka do dyspozycji na oba wieczory",
+                "Na paintball trzeba być mniej-więcej trzeźwym",
+              ]}
+            />
+          </div>
+        </motion.div>
 
         {/* SEKCJE INFO */}
         <motion.div
