@@ -36,7 +36,7 @@ const HeroSection = () => {
           transition={{ delay: 0.8 }}
           className="text-2xl md:text-3xl font-bold text-secondary mb-2"
         >
-          🎰 Piotr wchodzi w grę 🎰
+          🎰 Ostry wchodzi w grę 🎰
         </motion.p>
 
         <motion.div
@@ -51,7 +51,7 @@ const HeroSection = () => {
             <span className="bg-muted px-4 py-2 rounded-lg text-neon-green font-bold">POZNAŃ</span>
           </div>
           <p className="text-muted-foreground text-sm mt-2">
-            Ślub: 19 czerwca 2026 · Max 14 wojowników · Organizator: Filip (świadek)
+            Ślub: 19 czerwca 2026 · Organizator: Filip (świadek)
           </p>
         </motion.div>
 

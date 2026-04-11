@@ -2,6 +2,7 @@ import HeroSection from "@/components/HeroSection";
 import DaySection from "@/components/DaySection";
 import TimelineEvent from "@/components/TimelineEvent";
 import InfoCard from "@/components/InfoCard";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { motion } from "framer-motion";
 
 const Index = () => {
@@ -18,27 +19,27 @@ const Index = () => {
           emoji="🎭"
         >
           <TimelineEvent
-            time="14:45"
-            title="Tajna zbiórka pod chatą Ostrego"
-            description="Zbieramy się cicho jak ninja. Kto może wcześniej skończyć robotę — niech kończy. Kominiarki mile widziane, zabawkowe karabiny obowiązkowe. Porywamy Piotra i ładujemy do busa — najlepiej z zawiązanymi oczami."
+            time="Do ustalenia"
+            title="Tajna zbiórka i porwanie Ostrego"
+            description="Zbieramy się cicho pod chatą Ostrego. Potrzebnych min. 1, max 3 wspólników, którzy urwą się wcześniej z roboty — bo od razu jedziemy na Escape Forest. Porywamy Ostrego i ładujemy do busa z zawiązanymi oczami."
             emoji="🥷"
             color="pink"
             funFact="Ostry pewnie będzie myślał, że idzie wyrzucić śmieci. Nie idzie."
           />
 
           <TimelineEvent
-            time="15:30"
+            time="~15:30"
             title="Escape Forest — Pabianice"
-            description="Piotr ląduje w lesie z zawiązanymi oczami, zdejmujemy opaskę i… ma 2 godziny, żeby uciec. Zagadki w lesie, bo Ostry kocha łamigłówki. Idealny prolog do kawalerskiego — od razu z grubej rury."
+            description="Scenariusz: POSTAPO. Ostry ląduje w lesie z zawiązanymi oczami, zdejmujemy opaskę i… ma 2 godziny, żeby uciec. Zagadki w lesie, bo Ostry kocha łamigłówki. Idealny prolog — od razu z grubej rury. Reszta ekipy dołącza pod koniec (~17:30)."
             emoji="🌲"
             color="green"
-            funFact="Limit 5 osób — kto pierwszy, ten lepszy. Reszta ekipy przyjeżdża pod koniec."
+            funFact="📍 ul. Stara 666, Pabianice. Limit 5 osób — kto pierwszy, ten lepszy."
           />
 
           <TimelineEvent
             time="~17:30"
             title="Załadunek i jazda do Poznania"
-            description="Pakujemy się do aut i ruszamy. ~2-2.5h drogi. Po drodze browary, muzyka, i jakieś zadanie/zagadka dla Ostrego, żeby nie chlał za szybko — bo jak 13 ziomków powie 'da ze mną się nie napijesz', to leży przed Poznaniem."
+            description="Pakujemy się do aut i ruszamy. Ok. 2,5h drogi. Po drodze browary, muzyka i jakieś zadanie/zagadka dla Ostrego — żeby się nie nabzdryngolił za szybko (jest na diecie przed ślubem, mało pije, jak 13 ziomków powie 'da ze mną się nie napijesz' to leży przed Poznaniem)."
             emoji="🚐"
             color="blue"
             funFact="Z Pabianic do Poznania jest szybciej niż z centrum Łodzi. Kto by pomyślał."
@@ -46,14 +47,14 @@ const Index = () => {
 
           <TimelineEvent
             time="20:00 – 21:00"
-            title="Przyjazd do Kamp Formoza"
-            description="Rozładunek, zakwaterowanie, ogarnięcie się. Piwko na przywitanie, schowanie żarcia do lodówki, podłączenie głośnika. Kto chce — prysznic. Kto nie chce — i tak prysznic. Koszula mile widziana, bo Ostry lubi się elegancko ubrać."
+            title="Przyjazd do Camp Formoza"
+            description="Rozładunek, zakwaterowanie, ogarnięcie się. Piwko na przywitanie, schowanie żarcia do lodówki, podłączenie głośnika. Sugerowany ubiór: luźna koszula — bo Ostry lubi się elegancko ubrać, a my gramy w Las Vegas."
             emoji="🏕️"
             color="gold"
           />
 
           <TimelineEvent
-            time="21:00"
+            time="21:00 – 00:00"
             title="🎰 LAS VEGAS BABY! — Blackjack z krupierem"
             description="Świecący napis Las Vegas, profesjonalny krupier, żetony, stół do blackjacka — odpalamy łychę, wódeczkę, cytrynóweczkę i jazda! Krupier jest z nami 3 godziny. Do tego piłkarzyki, dart, bilard. Kto nie gra w karty — gra w coś innego. Kto nie gra w nic — pije."
             emoji="🃏"
@@ -67,7 +68,7 @@ const Index = () => {
             description="Od północy to już freestyle. Muzyka głośniej, wódka częściej. Salkę mamy na dwa dni, więc nawet jak skończymy o 6:00 — idziemy spać na spokojnie. Nikt nas nie goni."
             emoji="🌙"
             color="pink"
-            funFact="Na kawalerskim Filipa siedzieli z Ostrym do białego rana i klepali wódkę z gwinta. Historia lubi się powtarzać."
+            funFact="Na moim kawalerskim siedzieliśmy z Ostrym do białego rana i klepaliśmy wódkę z gwinta. Historia lubi się powtarzać."
           />
         </DaySection>
 
@@ -81,7 +82,7 @@ const Index = () => {
           <TimelineEvent
             time="~11:00"
             title="Pobudka i śniadanie"
-            description="Wstajemy kiedy wstajemy, ale najlepiej do 11:00. Śniadanie z pudełek cateringowych (typ Kuchnia Wikinga) — każdy bierze co chce, zjada, pudełko wyrzuca. Zero zmywania, zero gotowania. Maksymalny chill."
+            description="Wstajemy kiedy wstajemy, ale najlepiej do 11:00. Śniadanie z pudełek cateringowych (typ Kuchnia Wikinga) — każdy bierze co chce, zjada, pudełko wyrzuca. Zero zmywania, zero gotowania. Chillujemy."
             emoji="🍳"
             color="blue"
           />
@@ -97,43 +98,27 @@ const Index = () => {
           <TimelineEvent
             time="13:00 – ~16:00"
             title="PAINTBALL! 🎯"
-            description="500 kulek na osobę w cenie. Dodatkowe kulki 50 zł / 500 szt. 2.5-3 godziny strzelania, taktyki i wrzasków. Jak będziemy grzeczni — dłużej. Jak nie — krócej. Ostry dostanie prawdopodobnie najwięcej kulek. Bo tak trzeba."
+            description="500 kulek na osobę w cenie. Dodatkowe kulki można dokupić na miejscu (50 zł / 500 szt). 2.5-3 godziny strzelania, taktyki i wrzasków. Jak będziemy grzeczni — dłużej. Jak nie — krócej. Ostry dostanie prawdopodobnie najwięcej kulek. Bo tak trzeba."
             emoji="🔫"
             color="pink"
             funFact="Taktycznie pijany być nie można. Ale to jest kawalerski, więc… granice są płynne."
           />
 
           <TimelineEvent
-            time="16:00 – 20:00"
-            title="Chill & wolne pole do popisu"
-            description="Wracamy na bazę, odpoczywamy. Kto chce — spacer wokół jeziorka. Kto chce — drzemka. A kto chce się wykazać — może przygotować zadanie/zagadkę dla Ostrego! Bushcraft, quiz, wyzwanie — droga wolna. Fajnie jakby ktoś zaszczył nas niespodzianką."
+            time="~16:00 – 20:00"
+            title="Odpoczynek i wolne pole do popisu"
+            description="Wracamy na bazę, odpoczywamy. Czas wolny — rób co chcesz. A kto chce się wykazać — może przygotować zadanie lub atrakcję dla Ostrego. Droga wolna, niespodzianka mile widziana."
             emoji="🎣"
             color="blue"
           />
 
           <TimelineEvent
-            time="20:00"
-            title="GRILL 🥩"
-            description="Grill z obsługą (wymóg Kamp Formoza — nie można samemu odpalać). Podstawowy pakiet + nasze własne mięsiwa: karkówka, kiełbaski, kotlety mielone od żony Filipa (legenda). Potem dokładamy swój węgiel i ciągniemy dalej."
+            time="20:00 – do oporu"
+            title="Grill, prezent i wieczór #2"
+            description="Zaczynamy od oficjalnego wręczenia wspólnego prezentu dla Ostrego — to jest otwarcie drugiego wieczoru. Potem grill z obsługą (wymóg Camp Formoza) + nasze mięsiwa: karkówka, kiełbaski, kotlety mielone od żony Filipa. Jak pogoda dobra — ognisko na zewnątrz. Jak zła — impreza w salce. Mamy oba warianty. Kto chce przygotować jakąś atrakcję na wieczór — proszę bardzo!"
             emoji="🔥"
             color="gold"
-          />
-
-          <TimelineEvent
-            time="Po grillu"
-            title="Wieczór niespodzianka"
-            description="Pomysły na stole: testowanie śmiesznych piwek w ciemno (z opisami od ChatGPT), roast Ostrego (każdy po 3 min żartów), albo coś co ktoś z Was wymyśli. Jak pogoda dobra — ognisko. Jak zła — salka. Mamy oba warianty zabezpieczone."
-            emoji="🍺"
-            color="pink"
-            funFact="Test piwa w ciemno: kupujemy 10 dziwnych piw, próbujemy, oceniamy, śmiejemy się."
-          />
-
-          <TimelineEvent
-            time="Kiedy padniemy"
-            title="Sen (lub brak snu)"
-            description="Drugi wieczór raczej wcześniej zalegniemy. Raczej. Prawdopodobnie. Może."
-            emoji="😴"
-            color="blue"
+            funFact="Salkę mamy zarezerwowaną na drugą noc, więc niezależnie od pogody jesteśmy zabezpieczeni."
           />
         </DaySection>
 
@@ -146,29 +131,67 @@ const Index = () => {
         >
           <TimelineEvent
             time="~11:00"
-            title="Wymeldowanie z Kamp Formoza"
+            title="Wymeldowanie z Camp Formoza"
             description="Zbieramy manatki, ładujemy auta. Ostry myśli, że wracamy do Łodzi. Ostry się myli."
             emoji="📦"
             color="green"
           />
 
-          <TimelineEvent
-            time="PLAN A ☀️"
-            title="Tajny zjazd na lotnisko Bieglar"
-            description="Zamiast jechać do Łodzi, skręcamy na lotnisko pod Poznaniem. Ostry orientuje się dopiero jak widzi spadochrony. SKOK ZE SPADOCHRONEM — prezent od Filipa jako świadka! 🎁 Czas jazdy taki sam (~2h do Łodzi), więc Ostry się nie kapnie."
-            emoji="✈️"
-            color="gold"
-            funFact="Filip też skacze. Bo jak już tam być, to czemu nie. Kto jeszcze chce — ~1000 zł / skok."
-          />
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="pl-8 md:pl-12 pb-12"
+          >
+            <Tabs defaultValue="planA" className="w-full">
+              <TabsList className="w-full mb-6">
+                <TabsTrigger value="planA" className="flex-1 text-base font-bold">
+                  ☀️ Plan A — Skok
+                </TabsTrigger>
+                <TabsTrigger value="planB" className="flex-1 text-base font-bold">
+                  🌧️ Plan B — Grill u Ostrego
+                </TabsTrigger>
+              </TabsList>
 
-          <TimelineEvent
-            time="PLAN B 🌧️"
-            title="Grill u Ostrego"
-            description="Jeśli pogoda do dupy / jesteśmy za bardzo najebani / skoki odwołane — jedziemy prosto do Ostrego. Narzeczona przygotuje karkówkę, colę, wjeżdżamy na chatę, otwieramy bramę, wchodzimy, siadamy i mamy wyjebane. Klasyk."
-            emoji="🏠"
-            color="blue"
-            funFact="Na kawalerskim Filipa dokładnie tak wyglądał finał i to był najlepszy moment."
-          />
+              <TabsContent value="planA">
+                <div className="rounded-xl border border-neon-gold/30 bg-neon-gold/5 p-5 md:p-6 space-y-4">
+                  <div className="flex items-center gap-3 mb-2">
+                    <span className="text-2xl">✈️</span>
+                    <span className="font-mono text-sm text-neon-gold opacity-70">Dobra pogoda + trzeźwość</span>
+                  </div>
+                  <h3 className="text-xl font-bold text-foreground">Tajny zjazd na lotnisko Bednary</h3>
+                  <p className="text-muted-foreground leading-relaxed">
+                    Zamiast jechać do Łodzi, skręcamy na lotnisko pod Poznaniem (~1h jazdy). Ostry orientuje się dopiero jak widzi spadochrony. <span className="text-primary font-bold">SKOK ZE SPADOCHRONEM</span> — to jest mój prezent dla Ostrego jako świadka! 🎁
+                  </p>
+                  <p className="text-muted-foreground leading-relaxed">
+                    Czas jazdy z lotniska do Łodzi jest taki sam jak z Camp Formoza (~2,5h), więc Ostry się nie kapnie, że jedziemy w złą stronę.
+                  </p>
+                  <p className="text-muted-foreground leading-relaxed">
+                    Ja też skaczę, bo jak już tam być to czemu nie. <span className="text-primary font-bold">Kto jeszcze chce skoczyć — musi dać znać wcześniej</span> + zaliczka 400 zł (uwaga: może przepaść jeśli pogoda/warunki nie pozwolą!).
+                  </p>
+                  <p className="text-sm italic text-muted-foreground/60">
+                    💡 Po skoku wracamy do Łodzi (~2,5h), wbijamy do Ostrego na ostatniego browarka i pogadanki. Potem się rozchodzimy.
+                  </p>
+                </div>
+              </TabsContent>
+
+              <TabsContent value="planB">
+                <div className="rounded-xl border border-neon-blue/30 bg-neon-blue/5 p-5 md:p-6 space-y-4">
+                  <div className="flex items-center gap-3 mb-2">
+                    <span className="text-2xl">🏠</span>
+                    <span className="font-mono text-sm text-neon-blue opacity-70">Zła pogoda / za mocny kac / skoki odwołane</span>
+                  </div>
+                  <h3 className="text-xl font-bold text-foreground">Grill u Ostrego</h3>
+                  <p className="text-muted-foreground leading-relaxed">
+                    Jeśli pogoda do dupy, jesteśmy za bardzo najebani albo skoki odwołane — jedziemy prosto do Ostrego. Martyna przygotuje karkówkę i zaopatrzenie. Wjeżdżamy na chatę, otwieramy bramę, wchodzimy, siadamy i mamy wyjebane. Klasyk.
+                  </p>
+                  <p className="text-sm italic text-muted-foreground/60">
+                    💡 Na moim kawalerskim dokładnie tak wyglądał finał i to był najlepszy moment. Niby że już go zostawiamy, a po prostu wchodzimy i rozbieramy się i siadamy.
+                  </p>
+                </div>
+              </TabsContent>
+            </Tabs>
+          </motion.div>
 
           <TimelineEvent
             time="~13:00 – 15:00"
@@ -194,45 +217,47 @@ const Index = () => {
               title="Kasa"
               emoji="💰"
               items={[
-                "Zaliczka: 500 zł na osobę (na Kamp Formoza)",
-                "Reszta — rozliczymy po fakcie",
-                "Każdy bierze 1 butelkę alkoholu ze sobą",
+                "Zaliczka: 500 zł Blikiem → 505 205 155 (Filip)",
+                "Skok ze spadochronem: zaliczka 400 zł (opcja, może przepaść!)",
+                "Reszta kosztów — rozliczymy po powrocie",
                 "Paliwo dzielimy po jeździe",
-                "Skok ze spadochronem: ~1000 zł (opcja)",
+                "Każdy bierze 1 butelkę mocnego alkoholu jaki lubi",
               ]}
             />
             <InfoCard
               title="Co zabrać"
               emoji="🎒"
               items={[
-                "Ubrania na ciepło I na zimno (maj bywa zdradliwy)",
-                "Buty do zniszczenia na paintball",
-                "Koszula na piątkowy wieczór (Vegas vibes)",
+                "Kurtka zimowa (maj = może być pizgawica)",
+                "Buty i ciuchy do zniszczenia na paintball",
+                "Koszula na piątkowy wieczór (Casino Night vibes)",
+                "Czołówka i powerbank",
                 "1 butelka ulubionego alkoholu",
                 "Dobry humor i gotowość na niespodzianki",
               ]}
             />
             <InfoCard
-              title="Transport"
+              title="Transport & deklaracje"
               emoji="🚐"
               items={[
-                "Bus 9-osobowy (imprezowy wóz)",
-                "Dodatkowe auto/auta do ustalenia",
-                "Potrzebny kierowca na powrót (trzeźwy rano!)",
-                "Kto chce wrócić osobno — dać znać wcześniej",
+                "Bus 9-osobowy (imprezowy wóz) — kto jedzie busem?",
+                "Kto jedzie własnym autem?",
+                "Kto prowadzi busa w piątek?",
+                "Kto nie zdąży do Pabianic na 17:30? (dołącza w Poznaniu)",
+                "Niedzielni Szoferzy — kto jest trzeźwy rano na powrót?",
               ]}
             />
             <InfoCard
-              title="Zadania do podziału"
+              title="Role do obsadzenia"
               emoji="🎯"
               items={[
-                "🎵 DJ — playlista na cały wyjazd",
-                "🧊 Lodówkowy — ogarnianie żarcia i zimnych piwek",
-                "🔫 Bronimistrz — zabawkowe karabiny na porwanie",
-                "🔥 Grill master — nadzorowanie grilla w sobotę",
-                "🎁 Prezent wspólny — głosujcie co kupić!",
+                "🥷 Wspólnicy Porwania — min 1, max 3 (urwać się z roboty + Escape Forest)",
+                "🧩 Reżyser Rozrywki w Trasie — zadanie/zagadka dla Ostrego na 2,5h drogi",
+                "🎪 Kierownik Zamieszania — gra/zabawa na sobotni wieczór",
+                "🎵 DJ Wyjazdu — playlista na cały wyjazd",
+                "🧊 Kwatermistrz — lodówka, napoje, logistyka żarcia",
+                "🔥 Szef Rusztu — sobotni grill",
                 "🍋 Cytrynówka — Tomcio, doładuj zapasy!",
-                "🧩 Zadanie niespodzianka — kto chce wymyślić coś dla Ostrego",
               ]}
             />
           </div>
@@ -248,16 +273,16 @@ const Index = () => {
           <span className="text-4xl mb-4 block">🎁</span>
           <h3 className="text-xl font-bold text-foreground mb-2">Prezent wspólny</h3>
           <p className="text-muted-foreground leading-relaxed max-w-lg mx-auto">
-            Filip daje swój prezent osobno (skok ze spadochronem). Ale potrzebujemy <span className="text-primary font-bold">wspólny prezent od ekipy</span>! 
-            Spinki? Łycha whisky? Coś do offroadu? Gadżet z kutasem? Głosujcie i dajcie znać na grupie.
-            Wręczenie: sobota po północy, w odświętnym klimacie (czyt. najebani).
+            Mój prezent dla Ostrego daję osobno (skok ze spadochronem). Ale potrzebujemy <span className="text-primary font-bold">wspólny prezent od ekipy</span>! 
+            Dajcie znać na grupie czy macie pomysł — spinki, łycha whisky, coś do offroadu? Głosujcie.
+            Wręczenie: sobota o 20:00, oficjalne otwarcie drugiego wieczoru.
           </p>
         </motion.div>
 
         {/* FOOTER */}
         <div className="text-center py-12 border-t border-border">
           <p className="text-muted-foreground text-sm">
-            Organizator: <span className="text-primary font-bold">Filip</span> (świadek) · Pytania na grupę
+            Organizator: <span className="text-primary font-bold">Filip</span> (świadek) · Pytania na grupę · Kryptonim: <span className="text-primary font-bold">KNUR</span>
           </p>
           <p className="text-muted-foreground/50 text-xs mt-2">
             Ostry, jeśli to czytasz — zamknij to natychmiast. Nie psuj sobie zabawy. 🙈
