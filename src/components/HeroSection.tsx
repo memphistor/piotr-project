@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 
 const HeroSection = () => {
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden px-4">
+    <section className="relative flex items-center justify-center overflow-hidden px-4 pt-24 pb-12 md:pt-32 md:pb-16">
       {/* Background glow effects */}
       <div className="absolute inset-0 overflow-hidden">
         <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-neon-gold/10 rounded-full blur-3xl" />
@@ -30,29 +30,17 @@ const HeroSection = () => {
           <span className="text-foreground">OSTREGO</span>
         </motion.h1>
 
-        <motion.p
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 0.8 }}
-          className="text-2xl md:text-3xl font-bold text-secondary mb-2"
-        >
-          🎰 Ostry wchodzi w grę 🎰
-        </motion.p>
-
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 1 }}
+          transition={{ delay: 0.8 }}
           className="mt-8 flex flex-col items-center gap-3"
         >
           <div className="flex items-center gap-4 text-lg font-mono">
             <span className="bg-muted px-4 py-2 rounded-lg text-primary font-bold">8-10 MAJA 2026</span>
             <span className="text-muted-foreground">→</span>
-            <span className="bg-muted px-4 py-2 rounded-lg text-neon-green font-bold">POZNAŃ</span>
+            <span className="bg-muted px-4 py-2 rounded-lg text-neon-green font-bold">CAMP FORMOZA</span>
           </div>
-          <p className="text-muted-foreground text-sm mt-2">
-            Ślub: 19 czerwca 2026 · Organizator: Filip (świadek)
-          </p>
         </motion.div>
 
       </div>
