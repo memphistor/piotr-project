@@ -1,4 +1,3 @@
-import { motion } from "framer-motion";
 import { useState, useEffect } from "react";
 
 const targetDate = new Date("2026-05-08T00:00:00").getTime();
@@ -46,14 +45,11 @@ const HeroSection = () => {
       </div>
 
       <div className="relative z-10 text-center max-w-3xl mx-auto">
-        <motion.p
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.2 }}
-          className="text-neon-pink font-mono uppercase tracking-[0.3em] text-sm mb-4"
+        <p
+          className="text-neon-pink font-mono uppercase tracking-[0.3em] text-sm mb-4 animate-fade-in"
         >
           🔥 Ściśle tajne 🔥
-        </motion.p>
+        </p>
 
         <h1
           className="text-5xl md:text-7xl lg:text-8xl font-black tracking-tight mb-4"
@@ -63,11 +59,9 @@ const HeroSection = () => {
           <span className="text-foreground">OSTREGO</span>
         </h1>
 
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.8 }}
-          className="mt-8 flex flex-col items-center gap-6"
+        <div
+          className="mt-8 flex flex-col items-center gap-6 animate-fade-in"
+          style={{ animationDelay: "0.3s", animationFillMode: "both" }}
         >
           <div className="flex items-center gap-4 text-lg font-mono">
             <span className="bg-muted px-4 py-2 rounded-lg text-primary font-bold">8-10 MAJA 2026</span>
@@ -84,7 +78,7 @@ const HeroSection = () => {
             <span className="text-2xl md:text-4xl font-bold text-muted-foreground">:</span>
             <CountdownUnit value={seconds} label="sek" />
           </div>
-        </motion.div>
+        </div>
       </div>
     </section>
   );
