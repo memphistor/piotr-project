@@ -296,14 +296,14 @@ const Index = () => {
                 "Buty i ciuchy do zniszczenia na paintball",
                 "Koszula na piątkowy wieczór (Casino Night vibes)",
                 "Czołówka i powerbank",
-                "Ręcznik i klapki (prysznice są wspólne)",
+                
               ]}
             />
             <InfoCard
               title="Transport & deklaracje"
               emoji="🚐"
               items={[
-                "Bus 7-osobowy (imprezowy wóz) — kto jedzie busem?",
+                "Bus 7-9 osobowy (imprezowy wóz) — kto jedzie busem?",
                 "Kto jedzie własnym autem?",
                 "Kto prowadzi busa w piątek?",
                 "Kto nie zdąży do Pabianic na 17:30? (dołącza pod Poznaniem)",
@@ -337,8 +337,7 @@ const Index = () => {
           <h3 className="text-xl font-bold text-foreground mb-2">Prezent wspólny</h3>
           <p className="text-muted-foreground leading-relaxed max-w-lg mx-auto">
             Mój prezent dla Ostrego od świadka daję osobno (skok ze spadochronem). Ale potrzebujemy <span className="text-primary font-bold">wspólny prezent od ekipy</span>! 
-            Dajcie znać na grupie czy macie pomysł — spinki, łycha whiskey, coś do offroadu, coś śmiesznego? Głosujcie.
-            Wręczenie: sobota o 20:00, oficjalne otwarcie drugiego wieczoru.
+             Dajcie znać na grupie czy macie pomysł — spinki, łycha whiskey, coś do offroadu, coś śmiesznego?
           </p>
         </motion.div>
 
