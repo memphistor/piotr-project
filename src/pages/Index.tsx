@@ -259,7 +259,7 @@ const Index = () => {
               <h4 className="text-primary font-bold mb-2 flex items-center gap-2">⚠️ Zasady</h4>
               <ul className="space-y-1 text-muted-foreground text-sm">
                 <li>▸ Na paintball trzeba być trzeźwym (tak mówi regulamin)</li>
-                <li>▸ Podział pokojów ustalamy bliżej terminu</li>
+                <li>▸ Podział pokojów ustalcie sobie sami między sobą</li>
                 <li>▸ Salka do dyspozycji na oba wieczory</li>
               </ul>
             </div>
@@ -296,7 +296,7 @@ const Index = () => {
                 "Buty i ciuchy do zniszczenia na paintball",
                 "Koszula na piątkowy wieczór (Casino Night vibes)",
                 "Czołówka i powerbank",
-                "Dobry humor i gotowość na niespodzianki",
+                "Ręcznik i klapki (prysznice są wspólne)",
               ]}
             />
             <InfoCard
