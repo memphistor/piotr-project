@@ -309,7 +309,7 @@ const Index = () => {
             <h3 className="text-xl font-bold text-foreground mb-2">Prezent wspólny</h3>
             <p className="text-muted-foreground leading-relaxed max-w-lg mx-auto">
               Mój prezent dla Ostrego od świadka daję osobno (skok ze spadochronem). Ale potrzebujemy <span className="text-primary font-bold">wspólny prezent od ekipy</span>! 
-               Dajcie znać na grupie czy macie pomysł — spinki, łycha whiskey, coś do offroadu, coś śmiesznego?
+               Dajcie znać na grupie czy macie pomysł — spinki, łycha whisky, coś do offroadu, coś śmiesznego?
             </p>
           </div>
 
