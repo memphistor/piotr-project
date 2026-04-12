@@ -55,16 +55,13 @@ const HeroSection = () => {
           🔥 Ściśle tajne 🔥
         </motion.p>
 
-        <motion.h1
-          initial={{ opacity: 0, scale: 0.8 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ delay: 0.4, type: "spring", stiffness: 100 }}
+        <h1
           className="text-5xl md:text-7xl lg:text-8xl font-black tracking-tight mb-4"
         >
           <span className="text-primary">KAWALERSKI</span>
           <br />
           <span className="text-foreground">OSTREGO</span>
-        </motion.h1>
+        </h1>
 
         <motion.div
           initial={{ opacity: 0, y: 20 }}
