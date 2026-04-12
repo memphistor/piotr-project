@@ -220,9 +220,6 @@ const Index = () => {
                     <span className="text-primary font-bold">~14:00–17:00</span> — Grillujesz, pijesz browara, opowiadasz historyjki z kawalerskiego. Taki bonus chillout. Potem powolutku się rozchodzimy.
                   </p>
                 </div>
-                <p className="text-sm italic text-muted-foreground/60">
-                  💡 Na moim kawalerskim dokładnie tak wyglądał finał i to był najlepszy moment.
-                </p>
               </motion.div>
             )}
           </motion.div>
