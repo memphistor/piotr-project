@@ -313,6 +313,61 @@ const Index = () => {
             </p>
           </div>
 
+          {/* OBSADZONE ROLE */}
+          <div className="mb-16">
+            <h2 className="text-3xl font-black text-foreground mb-8 flex items-center gap-3">
+              ✅ Obsadzone role i zadania
+            </h2>
+            <div className="rounded-xl border border-neon-green/30 bg-neon-green/5 p-6 md:p-8">
+              <ul className="space-y-3">
+                {[
+                  { role: "🍋 Cytrynówka", person: "Kabza" },
+                  { role: "🥷 Porwanie Ostrego", person: "Filip, Kabza" },
+                  { role: "🚗 Przejazd własnym autem", person: "Adam (zabiera: Pietruch)" },
+                  { role: "🚐 Przejazd do Poznania (bus)", person: "Wojtek" },
+                  { role: "🔙 Kierowca na powrót", person: "Wojtek (?)" },
+                  { role: "🚌 Escape bus", person: "Kamil" },
+                ].map((item, i) => (
+                  <li key={i} className="flex items-center gap-3 text-foreground">
+                    <span className="text-sm font-bold min-w-[200px] md:min-w-[260px]">{item.role}</span>
+                    <span className="text-neon-green font-bold">→</span>
+                    <span className="text-muted-foreground">{item.person}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+
+          {/* CO JESZCZE DO USTALENIA */}
+          <div className="mb-16">
+            <h2 className="text-3xl font-black text-foreground mb-8 flex items-center gap-3">
+              ❓ Co jeszcze musimy ustalić
+            </h2>
+            <div className="rounded-xl border border-neon-gold/30 bg-neon-gold/5 p-6 md:p-8 space-y-4">
+              {[
+                { emoji: "💰", title: "Zaliczka 500 zł", desc: "Kto jeszcze nie wpłacił? Blik → 505 205 155 (Filip)" },
+                { emoji: "🪂", title: "Skok ze spadochronem", desc: "Kto chce skoczyć? Daj znać + zaliczka 400 zł (może przepaść!)" },
+                { emoji: "🥷", title: "Wspólnicy Porwania", desc: "Potrzebuję jeszcze min 1 osobę (max 3 łącznie z Filipem i Kabzą) — trzeba urwać się z roboty i jechać na Escape Forest" },
+                { emoji: "🧩", title: "Reżyser Rozrywki w Trasie", desc: "Kto przygotuje zadanie/zagadkę dla Ostrego na 2,5h jazdy?" },
+                { emoji: "🎪", title: "Kierownik Zamieszania", desc: "Kto ogarnie jakąś grę/zabawę na sobotni wieczór?" },
+                { emoji: "🎵", title: "DJ Wyjazdu", desc: "Kto szykuje playlistę na cały wyjazd?" },
+                { emoji: "🧊", title: "Kwatermistrz", desc: "Kto pilnuje lodówki, napojów i logistyki żarcia?" },
+                { emoji: "🔥", title: "Szef Rusztu", desc: "Kto ogarnia sobotni grill (mięso, obsługa)?" },
+                { emoji: "🚐", title: "Transport — deklaracje", desc: "Kto jedzie busem, kto swoim autem? Kto nie zdąży do Pabianic na 17:30?" },
+                { emoji: "🎁", title: "Prezent wspólny", desc: "Macie pomysł na wspólny prezent dla Ostrego? Wręczamy w sobotę o 20:00" },
+              ].map((item, i) => (
+                <div key={i} className="flex items-start gap-3">
+                  <span className="text-xl mt-0.5">{item.emoji}</span>
+                  <div>
+                    <h4 className="text-foreground font-bold text-sm">{item.title}</h4>
+                    <p className="text-muted-foreground text-sm">{item.desc}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+
+
         </main>
       </Suspense>
     </div>
