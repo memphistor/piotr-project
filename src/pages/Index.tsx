@@ -327,6 +327,7 @@ const Index = () => {
                   { role: "🚐 Przejazd do Poznania (bus)", person: "Wojtek" },
                   { role: "🔙 Kierowca na powrót", person: "Wojtek (?)" },
                   { role: "🚌 Escape bus", person: "Kamil" },
+                  { role: "🎵 DJ Wyjazdu", person: "Macierz" },
                 ].map((item, i) => (
                   <li key={i} className="flex items-center gap-3 text-foreground">
                     <span className="text-sm font-bold min-w-[200px] md:min-w-[260px]">{item.role}</span>
@@ -348,7 +349,7 @@ const Index = () => {
                 { emoji: "💰", title: "Zaliczka 500 zł", desc: "Kto jeszcze nie wpłacił? Blik → 505 205 155 (Filip)" },
                 { emoji: "🪂", title: "Skok ze spadochronem", desc: "Kto chce skoczyć? Daj znać + zaliczka 400 zł (może przepaść!)" },
                 { emoji: "🎪", title: "Kierownik Zamieszania", desc: "Kto ogarnie jakąś grę/zabawę na sobotni wieczór?" },
-                { emoji: "🎵", title: "DJ Wyjazdu", desc: "Kto szykuje playlistę na cały wyjazd?" },
+                
                 { emoji: "🧊", title: "Kwatermistrz", desc: "Kto pilnuje lodówki, napojów i logistyki żarcia?" },
                 { emoji: "🔥", title: "Szef Rusztu", desc: "Kto ogarnia sobotni grill (mięso, obsługa)?" },
                 { emoji: "🎁", title: "Prezent wspólny", desc: "Macie pomysł na wspólny prezent dla Ostrego? Wręczamy w sobotę o 20:00" },
