@@ -322,10 +322,9 @@ const Index = () => {
               <ul className="space-y-3">
                 {[
                   { role: "🍋 Cytrynówka", person: "Kabza" },
-                  { role: "🥷 Porwanie Ostrego", person: "Filip, Kabza" },
+                  { role: "🥷 Porwanie Ostrego", person: "Filip, Kabza, Wojtek" },
                   { role: "🚗 Przejazd własnym autem", person: "Adam (zabiera: Pietruch)" },
-                  { role: "🚐 Przejazd do Poznania (bus)", person: "Wojtek" },
-                  { role: "🔙 Kierowca na powrót", person: "Wojtek (?)" },
+                  { role: "🚐 Kierowca busa (tam i z powrotem)", person: "Wojtek / Banan" },
                   { role: "🌲 Escape Forest", person: "Kamil, Wojtek, Banan" },
                   { role: "🎵 DJ Wyjazdu", person: "Macierz" },
                 ].map((item, i) => (
