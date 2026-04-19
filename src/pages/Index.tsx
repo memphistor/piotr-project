@@ -326,7 +326,7 @@ const Index = () => {
                   { role: "🚗 Przejazd własnym autem", person: "Adam (zabiera: Pietruch)" },
                   { role: "🚐 Przejazd do Poznania (bus)", person: "Wojtek" },
                   { role: "🔙 Kierowca na powrót", person: "Wojtek (?)" },
-                  { role: "🚌 Escape bus", person: "Kamil" },
+                  { role: "🌲 Escape Forest", person: "Kamil, Wojtek, Banan" },
                   { role: "🎵 DJ Wyjazdu", person: "Macierz" },
                 ].map((item, i) => (
                   <li key={i} className="flex items-center gap-3 text-foreground">
