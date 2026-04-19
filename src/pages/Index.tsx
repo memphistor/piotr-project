@@ -346,6 +346,7 @@ const Index = () => {
             </h2>
             <div className="rounded-xl border border-neon-gold/30 bg-neon-gold/5 p-6 md:p-8 space-y-4">
               {[
+                { emoji: "💰", title: "Zaliczka 500 zł", desc: "Część osób jeszcze nie wpłaciła — szczegóły w sekcji 'Podsumowanie wpłat' niżej. Blik → 505 205 155 (Filip)" },
                 { emoji: "🪂", title: "Skok ze spadochronem", desc: "Kto chce skoczyć? Daj znać + zaliczka 400 zł (może przepaść!)" },
                 { emoji: "🎪", title: "Kierownik Zamieszania", desc: "Kto ogarnie jakąś grę/zabawę na sobotni wieczór?" },
                 
