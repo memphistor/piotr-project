@@ -346,7 +346,6 @@ const Index = () => {
             </h2>
             <div className="rounded-xl border border-neon-gold/30 bg-neon-gold/5 p-6 md:p-8 space-y-4">
               {[
-                { emoji: "💰", title: "Zaliczka 500 zł", desc: "Kto jeszcze nie wpłacił? Blik → 505 205 155 (Filip)" },
                 { emoji: "🪂", title: "Skok ze spadochronem", desc: "Kto chce skoczyć? Daj znać + zaliczka 400 zł (może przepaść!)" },
                 { emoji: "🎪", title: "Kierownik Zamieszania", desc: "Kto ogarnie jakąś grę/zabawę na sobotni wieczór?" },
                 
@@ -365,6 +364,43 @@ const Index = () => {
             </div>
           </div>
 
+          {/* PODSUMOWANIE WPŁAT */}
+          <div className="mb-16">
+            <h2 className="text-3xl font-black text-foreground mb-8 flex items-center gap-3">
+              💰 Podsumowanie wpłat (zaliczka 500 zł)
+            </h2>
+            <div className="grid md:grid-cols-2 gap-6">
+              <div className="rounded-xl border border-neon-green/30 bg-neon-green/5 p-6">
+                <h3 className="text-lg font-bold text-foreground mb-4 flex items-center gap-2">
+                  ✅ Wpłacili
+                </h3>
+                <ul className="space-y-2">
+                  {["Filip", "Rusek", "Kabza", "Wojtek"].map((name) => (
+                    <li key={name} className="flex items-center gap-2 text-foreground">
+                      <span className="text-neon-green">▸</span>
+                      <span className="font-bold">{name}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div className="rounded-xl border border-destructive/30 bg-destructive/5 p-6">
+                <h3 className="text-lg font-bold text-foreground mb-4 flex items-center gap-2">
+                  ⏳ Brakuje wpłaty
+                </h3>
+                <ul className="space-y-2">
+                  {["Macierz", "Tomasz", "Pietruch", "Artur", "Adaś", "Kamil", "Porcu", "Banan"].map((name) => (
+                    <li key={name} className="flex items-center gap-2 text-foreground">
+                      <span className="text-destructive">▸</span>
+                      <span className="font-bold">{name}</span>
+                    </li>
+                  ))}
+                </ul>
+                <p className="text-muted-foreground text-sm mt-4">
+                  Blik → <span className="text-primary font-bold">505 205 155</span> (Filip)
+                </p>
+              </div>
+            </div>
+          </div>
 
         </main>
       </Suspense>
