@@ -325,7 +325,7 @@ const Index = () => {
                   { role: "🥷 Porwanie Ostrego", person: "Filip, Kabza, Wojtek" },
                   { role: "🚗 Przejazd własnym autem", person: "Adam (zabiera: Pietruch)" },
                   { role: "🚐 Kierowca busa (tam i z powrotem)", person: "Wojtek / Banan" },
-                  { role: "🌲 Escape Forest", person: "Kamil, Wojtek, Banan" },
+                  { role: "🌲 Escape Forest", person: "Kabza, Wojtek, Banan" },
                   { role: "🎵 DJ Wyjazdu", person: "Macierz" },
                 ].map((item, i) => (
                   <li key={i} className="flex items-center gap-3 text-foreground">
