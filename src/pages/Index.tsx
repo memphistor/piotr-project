@@ -352,7 +352,7 @@ const Index = () => {
                 
                 { emoji: "🧊", title: "Kwatermistrz", desc: "Kto pilnuje lodówki, napojów i logistyki żarcia?" },
                 { emoji: "🔥", title: "Szef Rusztu", desc: "Kto ogarnia sobotni grill (mięso, obsługa)?" },
-                { emoji: "🎁", title: "Prezent wspólny", desc: "Macie pomysł na wspólny prezent dla Ostrego? Wręczamy w sobotę o 20:00" },
+                
               ].map((item, i) => (
                 <div key={i} className="flex items-start gap-3">
                   <span className="text-xl mt-0.5">{item.emoji}</span>
