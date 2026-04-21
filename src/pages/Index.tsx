@@ -306,10 +306,11 @@ const Index = () => {
           {/* PREZENT */}
           <div className="bg-card border border-border rounded-xl p-6 md:p-8 mb-16 text-center">
             <span className="text-4xl mb-4 block">🎁</span>
-            <h3 className="text-xl font-bold text-foreground mb-2">Prezent wspólny</h3>
+            <h3 className="text-xl font-bold text-foreground mb-2">Prezent wspólny — ustalony! ✅</h3>
             <p className="text-muted-foreground leading-relaxed max-w-lg mx-auto">
-              Mój prezent dla Ostrego od świadka daję osobno (skok ze spadochronem). Ale potrzebujemy <span className="text-primary font-bold">wspólny prezent od ekipy</span>! 
-               Dajcie znać na grupie czy macie pomysł — spinki, whisky, coś do offroadu, coś śmiesznego?
+              Mój prezent dla Ostrego od świadka daję osobno (skok ze spadochronem). <span className="text-primary font-bold">Wspólny prezent od ekipy</span> jest już ustalony:
+              {" "}<span className="text-foreground font-bold">rajd off-road</span> + <span className="text-foreground font-bold">szlafrok z haftem „Pan Świnia”</span>. 🐷🚙
+              {" "}Wręczamy uroczyście w sobotę o 20:00.
             </p>
           </div>
 
@@ -351,7 +352,7 @@ const Index = () => {
                 
                 { emoji: "🧊", title: "Kwatermistrz", desc: "Kto pilnuje lodówki, napojów i logistyki żarcia?" },
                 { emoji: "🔥", title: "Szef Rusztu", desc: "Kto ogarnia sobotni grill (mięso, obsługa)?" },
-                { emoji: "🎁", title: "Prezent wspólny", desc: "Macie pomysł na wspólny prezent dla Ostrego? Wręczamy w sobotę o 20:00" },
+                
               ].map((item, i) => (
                 <div key={i} className="flex items-start gap-3">
                   <span className="text-xl mt-0.5">{item.emoji}</span>
