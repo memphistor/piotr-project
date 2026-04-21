@@ -1,9 +1,10 @@
 import { motion } from "framer-motion";
+import { ReactNode } from "react";
 
 interface InfoCardProps {
   title: string;
   emoji: string;
-  items: string[];
+  items: ReactNode[];
 }
 
 const InfoCard = ({ title, emoji, items }: InfoCardProps) => {
