@@ -282,22 +282,22 @@ const Index = () => {
                 items={[
                   "Bus 7-9 osobowy (imprezowy wóz) — kto jedzie busem?",
                   "Kto jedzie własnym autem?",
-                  "Kto prowadzi busa w piątek?",
+                  <span className="line-through opacity-60">Kto prowadzi busa w piątek?</span>,
                   "Kto nie zdąży do Pabianic na 17:30? (dołącza pod Poznaniem)",
-                  "Niedzielni Szoferzy — kto jest trzeźwy rano na powrót?",
+                  <span className="line-through opacity-60">Niedzielni Szoferzy — kto jest trzeźwy rano na powrót?</span>,
                 ]}
               />
               <InfoCard
                 title="Role do obsadzenia"
                 emoji="🎯"
                 items={[
-                  "🥷 Wspólnicy Porwania — min 1, max 3 (urwać się z roboty + Escape Forest)",
-                  "🧩 Reżyser Rozrywki w Trasie — zadanie/zagadka dla Ostrego na 2,5h drogi",
+                  <span className="line-through opacity-60">🥷 Wspólnicy Porwania — min 1, max 3 (urwać się z roboty + Escape Forest)</span>,
+                  <span className="line-through opacity-60">🧩 Reżyser Rozrywki w Trasie — zadanie/zagadka dla Ostrego na 2,5h drogi</span>,
                   "🎪 Kierownik Zamieszania — gra/zabawa na sobotni wieczór",
-                  "🎵 DJ Wyjazdu — playlista na cały wyjazd",
+                  <span className="line-through opacity-60">🎵 DJ Wyjazdu — playlista na cały wyjazd</span>,
                   "🧊 Kwatermistrz — lodówka, napoje, logistyka żarcia",
                   "🔥 Szef Rusztu — sobotni grill",
-                  "🍋 Cytrynówka — Tomcio, czy możemy Ci ukraść kilka litrów na wyjazd?",
+                  <span className="line-through opacity-60">🍋 Cytrynówka — zapas na wyjazd</span>,
                 ]}
               />
             </div>
@@ -323,10 +323,10 @@ const Index = () => {
               <ul className="space-y-3">
                 {[
                   { role: "🍋 Cytrynówka", person: "Kabza" },
-                  { role: "🥷 Porwanie Ostrego", person: "Filip, Kabza, Wojtek" },
+                  { role: "🥷 Porwanie Ostrego", person: "Filip, Kabza, Wojtek, Banan" },
                   { role: "🚗 Przejazd własnym autem", person: "Adam (zabiera: Pietruch)" },
                   { role: "🚐 Kierowca busa (tam i z powrotem)", person: "Wojtek / Banan" },
-                  { role: "🌲 Escape Forest", person: "Kabza, Wojtek, Banan" },
+                  { role: "🌲 Escape Forest", person: "Kabza, Wojtek, Banan, Filip" },
                   { role: "🎵 DJ Wyjazdu", person: "Macierz" },
                 ].map((item, i) => (
                   <li key={i} className="flex items-center gap-3 text-foreground">
