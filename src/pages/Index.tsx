@@ -376,7 +376,7 @@ const Index = () => {
                   ✅ Wpłacili
                 </h3>
                 <ul className="space-y-2">
-                  {["Filip", "Rusek", "Kabza", "Wojtek", "Macierz", "Pietruch", "Adaś"].map((name) => (
+                  {["Filip", "Rusek", "Kabza", "Wojtek", "Macierz", "Pietruch", "Adaś", "Porcu"].map((name) => (
                     <li key={name} className="flex items-center gap-2 text-foreground">
                       <span className="text-neon-green">▸</span>
                       <span className="font-bold">{name}</span>
@@ -389,7 +389,7 @@ const Index = () => {
                   ⏳ Brakuje wpłaty
                 </h3>
                 <ul className="space-y-2">
-                  {["Tomasz", "Artur", "Kamil", "Porcu", "Banan"].map((name) => (
+                  {["Tomasz", "Artur", "Kamil", "Banan"].map((name) => (
                     <li key={name} className="flex items-center gap-2 text-foreground">
                       <span className="text-destructive">▸</span>
                       <span className="font-bold">{name}</span>
