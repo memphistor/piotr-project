@@ -1,5 +1,6 @@
 import { lazy, Suspense, useState } from "react";
 import HeroSection from "@/components/HeroSection";
+import SummaryBox from "@/components/SummaryBox";
 
 const DaySection = lazy(() => import("@/components/DaySection"));
 const TimelineEvent = lazy(() => import("@/components/TimelineEvent"));
@@ -11,6 +12,7 @@ const Index = () => {
   return (
     <div className="min-h-screen bg-background text-foreground">
       <HeroSection />
+      <SummaryBox />
 
       <Suspense fallback={<div className="max-w-3xl mx-auto px-4 py-8 text-center text-muted-foreground">Ładowanie...</div>}>
         <main id="plan" className="max-w-3xl mx-auto px-4 py-8 md:py-12">
