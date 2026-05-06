@@ -27,11 +27,6 @@ const SummaryBox = () => {
             </span>
           </div>
 
-          <p className="text-foreground/90 text-sm md:text-base mb-6 mt-2 leading-relaxed">
-            Dobry, podsyłam zbiorcze podsumowanie, żebyście się niczym nie martwili oraz wiedzieli
-            o najważniejszych kwestiach i mikrozmianach :D
-          </p>
-
           <div className="mb-6 p-3 rounded-lg bg-neon-pink/10 border border-neon-pink/40">
             <p className="text-sm md:text-base">
               <span className="font-black text-neon-pink uppercase tracking-wider">📍 Adres bazy:</span>{" "}
@@ -71,15 +66,6 @@ const SummaryBox = () => {
             <Row label="Jedzenie">Zabezpieczone (Kuchnia Wikinga + Grill + Inne). Wystarczy na cały wyjazd, nic nie dokupujcie.</Row>
             <Row label="Napoje">Woda, cola, sprite (też Zero), piwo zwykłe, piwo 0% i cytrynówka.</Row>
             <Row label="Mocny alkohol (BYOB)">Każdy bierze to, co sam pije.</Row>
-            <div className="mt-2 p-3 rounded-lg bg-neon-gold/10 border border-neon-gold/40">
-              <p className="text-sm">
-                <span className="font-black text-neon-gold uppercase">⚠️ Ważne:</span>{" "}
-                <span className="text-foreground">
-                  Na miejscu jest bardzo mała lodówka. Kto ma lodówkę turystyczną podłączaną do prądu?
-                  Jeśli ktoś ma — prośba o info na priv!
-                </span>
-              </p>
-            </div>
           </Section>
 
           <Section title="5. Plan na weekend">
@@ -91,9 +77,6 @@ const SummaryBox = () => {
             <Row label="Powroty">Kto jak wraca od Ostrego do siebie to się ogarnie po powrocie :)</Row>
           </Section>
 
-          <p className="text-sm md:text-base text-foreground/90 mt-6 pt-4 border-t border-border">
-            Dajcie znać, jeśli są pytania! :) <span className="text-neon-pink font-bold">Pozdro!!! :D</span>
-          </p>
         </div>
       </div>
     </section>
