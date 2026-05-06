@@ -310,8 +310,8 @@ const Index = () => {
             <span className="text-4xl mb-4 block">🎁</span>
             <h3 className="text-xl font-bold text-foreground mb-2">Prezent wspólny — ustalony! ✅</h3>
             <p className="text-muted-foreground leading-relaxed max-w-lg mx-auto">
-              Mój prezent dla Ostrego od świadka daję osobno (skok ze spadochronem). <span className="text-primary font-bold">Wspólny prezent od ekipy</span> jest już ustalony:
-              {" "}<span className="text-foreground font-bold">rajd off-road</span> + <span className="text-foreground font-bold">szlafrok z haftem „Pan Świnia”</span>. 🐷🚙
+              Mój prezent dla Ostrego od świadka daję osobno (skok ze spadochronem). <span className="text-primary font-bold">Wspólny prezent od ekipy</span>:
+              {" "}<span className="text-foreground font-bold">szlafrok z haftem „Pan Świnia”</span>. 🐷
               {" "}Wręczamy uroczyście w sobotę o 20:00.
             </p>
           </div>
@@ -338,70 +338,6 @@ const Index = () => {
                   </li>
                 ))}
               </ul>
-            </div>
-          </div>
-
-          {/* CO JESZCZE DO USTALENIA */}
-          <div className="mb-16">
-            <h2 className="text-3xl font-black text-foreground mb-8 flex items-center gap-3">
-              ❓ Co jeszcze musimy ustalić
-            </h2>
-            <div className="rounded-xl border border-neon-gold/30 bg-neon-gold/5 p-6 md:p-8 space-y-4">
-              {[
-                { emoji: "💰", title: "Zaliczka 500 zł", desc: "Część osób jeszcze nie wpłaciła — szczegóły w sekcji 'Podsumowanie wpłat' niżej. Blik → 505 205 155 (Filip)" },
-                { emoji: "🪂", title: "Skok ze spadochronem", desc: "Kto chce skoczyć? Daj znać + zaliczka 400 zł (może przepaść!)" },
-                { emoji: "🎪", title: "Kierownik Zamieszania", desc: "Kto ogarnie jakąś grę/zabawę na sobotni wieczór?" },
-                
-                { emoji: "🧊", title: "Kwatermistrz", desc: "Kto pilnuje lodówki, napojów i logistyki żarcia?" },
-                { emoji: "🔥", title: "Szef Rusztu", desc: "Kto ogarnia sobotni grill (mięso, obsługa)?" },
-                
-              ].map((item, i) => (
-                <div key={i} className="flex items-start gap-3">
-                  <span className="text-xl mt-0.5">{item.emoji}</span>
-                  <div>
-                    <h4 className="text-foreground font-bold text-sm">{item.title}</h4>
-                    <p className="text-muted-foreground text-sm">{item.desc}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-
-          {/* PODSUMOWANIE WPŁAT */}
-          <div className="mb-16">
-            <h2 className="text-3xl font-black text-foreground mb-8 flex items-center gap-3">
-              💰 Podsumowanie wpłat (zaliczka 500 zł)
-            </h2>
-            <div className="grid md:grid-cols-2 gap-6">
-              <div className="rounded-xl border border-neon-green/30 bg-neon-green/5 p-6">
-                <h3 className="text-lg font-bold text-foreground mb-4 flex items-center gap-2">
-                  ✅ Wpłacili
-                </h3>
-                <ul className="space-y-2">
-                  {["Filip", "Rusek", "Kabza", "Wojtek", "Macierz", "Pietruch", "Adaś", "Porcu", "Banan", "Tomasz", "Kamil"].map((name) => (
-                    <li key={name} className="flex items-center gap-2 text-foreground">
-                      <span className="text-neon-green">▸</span>
-                      <span className="font-bold">{name}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-              <div className="rounded-xl border border-destructive/30 bg-destructive/5 p-6">
-                <h3 className="text-lg font-bold text-foreground mb-4 flex items-center gap-2">
-                  ⏳ Brakuje wpłaty
-                </h3>
-                <ul className="space-y-2">
-                  {["Artur"].map((name) => (
-                    <li key={name} className="flex items-center gap-2 text-foreground">
-                      <span className="text-destructive">▸</span>
-                      <span className="font-bold">{name}</span>
-                    </li>
-                  ))}
-                </ul>
-                <p className="text-muted-foreground text-sm mt-4">
-                  Blik → <span className="text-primary font-bold">505 205 155</span> (Filip)
-                </p>
-              </div>
             </div>
           </div>
 
