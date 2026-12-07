@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#0a0a0a"/>
+  <rect x="80" y="80" width="1040" height="470" rx="24" stroke="#262626" stroke-width="2"/>
+  <text x="600" y="270" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="88" font-weight="900" letter-spacing="-2">KAWALERSKI</text>
+  <text x="600" y="370" text-anchor="middle" fill="#f97316" font-family="system-ui, sans-serif" font-size="88" font-weight="900" letter-spacing="-2">OSTREGO</text>
+  <text x="600" y="450" text-anchor="middle" fill="#a3a3a3" font-family="system-ui, sans-serif" font-size="32">8–10 maja 2026 · Camp Formoza</text>
+  <text x="600" y="500" text-anchor="middle" fill="#525252" font-family="ui-monospace, monospace" font-size="22">PLAN MISJI</text>
+</svg>
